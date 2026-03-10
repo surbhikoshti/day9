@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout</title>
+  <style>
+    h1 {
+      text-align: center;
+    }
+
+    .row1, .row2, .row3, .row4 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: black;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .row1 {
+      height: 100px;
+      background-color: aqua;
+    }
+
+    .row2 {
+      height: 50px;
+      background-color: orange;
+    }
+
+    .row3 {
+      height: 500px;
+      background-color: #f0f0f0;
+      display: flex;
+    }
+
+    .row4 {
+      height: 50px;
+      background-color: aqua;
+    }
+
+    .sidebar1,
+    .sidebar2 {
+      width: 200px;
+      height: 100%;
+      background-color: #550000;
+      color: white;
+      writing-mode: vertical-rl;
+      text-align: center;
+    }
+
+    .content-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .before-content,
+    .after-content {
+      height: 100px;
+      background-color: #c84141;
+      text-align: center;
+      line-height: 80px;
+    }
+
+    .main-content {
+      flex: 3;
+      background-color: #ffffff;
+      text-align: center;
+      line-height: 300px;
+    }
+  </style>
+</head>
+<body>
+  <div class="main">
+    <div class="row1">header</div>
+    <div class="row2">horizontal menu</div>
+
+    <div class="row3">
+      <div class="sidebar1">side bar 1</div>
+
+      <div class="content-area">
+        <div class="before-content">before content</div>
+        <div class="main-content">content</div>
+        <div class="after-content">after content</div>
+      </div>
+
+      <div class="sidebar2">side bar 2</div>
+    </div>
+
+    <div class="row4">footer</div>
+  </div>
+</body>
+</html>
